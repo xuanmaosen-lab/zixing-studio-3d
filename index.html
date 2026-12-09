@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>子星的工作室 · Zixing's Studio</title>
+  <meta name="description" content="一间等距视角的 3D 微缩工作室：拖拽旋转、切换昼夜、点开物件看作品。">
+  <link rel="stylesheet" href="style.css">
+  <script type="importmap">
+    { "imports": {
+        "three": "./vendor/three.module.min.js",
+        "three/addons/": "./vendor/jsm/"
+    } }
+  </script>
+</head>
+<body data-mode="dusk">
+  <canvas id="scene" aria-label="子星的工作室 3D 场景"></canvas>
+
+  <header class="title">
+    <h1>子星的工作室</h1>
+    <p>Zixing's Studio · 一间 3D 微缩箱庭</p>
+  </header>
+
+  <nav class="modes" aria-label="时间">
+    <button data-mode="day">白天</button>
+    <button data-mode="dusk" class="on">黄昏</button>
+    <button data-mode="night">夜晚</button>
+    <span class="sep"></span>
+    <button id="lamp" class="on" title="台灯">台灯</button>
+  </nav>
+
+  <p class="hint">拖拽旋转 · 滚轮缩放 · 点击物件</p>
+
+  <div id="tip" class="tip" hidden></div>
+
+  <aside id="card" class="card" hidden>
+    <button class="close" aria-label="关闭">×</button>
+    <h2></h2>
+    <p class="body"></p>
+    <a class="link" target="_blank" rel="noopener"></a>
+  </aside>
+
+  <div id="loading" class="loading">正在布置工作室…</div>
+
+  <script type="module" src="main.js"></script>
+</body>
+</html>
